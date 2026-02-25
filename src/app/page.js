@@ -172,8 +172,7 @@ export default function Home() {
             <div className="hero-header-col-sm">
               <Copy animateOnScroll={false} delay={showPreloader ? 6.2 : 0.9}>
                 <h3>
-                  Systems thinking and creative execution brought into web
-                  development for consistent outcomes.
+                  Pensamiento sistémico y ejecución creativa aplicados al desarrollo web para obtener resultados consistentes.
                 </h3>
               </Copy>
             </div>
@@ -182,22 +181,22 @@ export default function Home() {
           <div className="hero-footer">
             <div className="hero-footer-col-lg">
               <Copy animateOnScroll={false} delay={showPreloader ? 6.2 : 0.9}>
-                <p className="sm caps mono">Studios</p>
-                <p className="sm caps mono">Toronto and Copenhagen</p>
+                <p className="sm caps mono">Estudios</p>
+                <p className="sm caps mono">Toronto y Copenhague</p>
               </Copy>
             </div>
             <div className="hero-footer-col-sm">
               <div className="hero-tags">
                 <Copy animateOnScroll={false} delay={showPreloader ? 6.2 : 0.9}>
-                  <p className="sm caps mono">Web Systems</p>
-                  <p className="sm caps mono">Interface Design</p>
-                  <p className="sm caps mono">Creative Development</p>
-                  <p className="sm caps mono">End to End Delivery</p>
+                  <p className="sm caps mono">Sistemas Web</p>
+                  <p className="sm caps mono">Diseño de Interfaz</p>
+                  <p className="sm caps mono">Desarrollo Creativo</p>
+                  <p className="sm caps mono">Entrega de Extremo a Extremo</p>
                 </Copy>
               </div>
 
               <div className="hero-link">
-                <BtnLink route="/contact" label="contact" />
+                <BtnLink route="/contact" label="contacto" />
               </div>
             </div>
           </div>

@@ -103,10 +103,10 @@ const page = () => {
           <div className="studio-header-copy">
             <Copy>
               <h2>
-                At Wu Wei Studio, we approach every project with quiet focus.
-                Through close collaboration and considered process, we build
-                digital work that reflects both the needs of our clients and the
-                values of our practice.
+                En Wu Wei Studio, abordamos cada proyecto con un enfoque sereno.
+                A través de una colaboración estrecha y un proceso meditado, construimos
+                trabajos digitales que reflejan tanto las necesidades de nuestros clientes como los
+                valores de nuestra práctica.
               </h2>
             </Copy>
           </div>
@@ -120,22 +120,16 @@ const page = () => {
             <div className="mission-intro-copy">
               <Copy>
                 <h3>
-                  We are a digital studio dedicated to creating clear and
-                  purposeful online experiences. Our work is rooted in
-                  structure, guided by systems, and shaped through close
-                  collaboration.
+                  Somos un estudio digital dedicado a crear experiencias en línea claras y con propósito. Nuestro trabajo se fundamenta en la estructura, se guía por sistemas y se moldea mediante una colaboración cercana.
                 </h3>
                 <br />
                 <h3>
-                  With a focus on design and development, we build scalable
-                  solutions that reflect quiet precision and long-term value.
-                  Every project is an exercise in restraint, intention, and
-                  technical care.
+                  Con un enfoque en el diseño y el desarrollo, construimos soluciones escalables que reflejan precisión serena y valor a largo plazo. Cada proyecto es un ejercicio de contención, intención y cuidado técnico.
                 </h3>
               </Copy>
 
               <div className="mission-link">
-                <BtnLink route="/work" label="View Work" dark />
+                <BtnLink route="/work" label="Ver Trabajos" dark />
               </div>
             </div>
           </div>
@@ -146,13 +140,10 @@ const page = () => {
         <section className="recognition">
           <div className="recognition-copy">
             <Copy>
-              <p className="sm caps">(Recognition)</p>
+              <p className="sm caps">(Reconocimiento)</p>
               <br />
               <h2>
-                Our work has been recognized by digital platforms and design
-                communities for its clarity, consistency, and attention to
-                detail. We focus on building systems that go beyond visuals
-                experiences.
+                Nuestro trabajo ha sido reconocido por plataformas digitales y comunidades de diseño por su claridad, consistencia y atención al detalle. Nos enfocamos en construir sistemas que van más allá de las experiencias visuales.
               </h2>
             </Copy>
           </div>

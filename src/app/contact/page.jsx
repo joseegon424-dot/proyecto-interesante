@@ -106,16 +106,16 @@ const page = () => {
         <div className="contact-copy-bio">
           <Copy delay={1}>
             <p className="caps sm">Wu Wei Studios</p>
-            <p className="caps sm">Toronto / Copenhagen</p>
+            <p className="caps sm">Toronto / Copenhague</p>
           </Copy>
         </div>
 
         <div className="contact-copy-tags">
           <Copy delay={1.15}>
-            <p className="caps sm">Web Systems</p>
-            <p className="caps sm">Interface Design</p>
-            <p className="caps sm">Creative Development</p>
-            <p className="caps sm">End To End Delivery</p>
+            <p className="caps sm">Sistemas Web</p>
+            <p className="caps sm">Diseño de Interfaz</p>
+            <p className="caps sm">Desarrollo Creativo</p>
+            <p className="caps sm">Entrega de Extremo a Extremo</p>
           </Copy>
         </div>
 
@@ -140,13 +140,13 @@ const page = () => {
         <div className="contact-copy-links">
           <Copy delay={1.6}>
             <a href="/studio" onClick={(e) => handleNavigation(e, "/studio")}>
-              <p className="caps sm">Studio Overview</p>
+              <p className="caps sm">Descripción del Estudio</p>
             </a>
             <a href="/archive" onClick={(e) => handleNavigation(e, "/archive")}>
-              <p className="caps sm">Project Archive</p>
+              <p className="caps sm">Archivo de Proyectos</p>
             </a>
             <a href="/work" onClick={(e) => handleNavigation(e, "/work")}>
-              <p className="caps sm">Selected Work</p>
+              <p className="caps sm">Trabajos Seleccionados</p>
             </a>
           </Copy>
         </div>
@@ -156,14 +156,14 @@ const page = () => {
         <div className="fc-col-lg">
           <div className="footer-text">
             <div className="footer-text-content">
-              <p className="sm caps">Developed by Codegrid</p>
+              <p className="sm caps">Desarrollado por xxx</p>
             </div>
           </div>
         </div>
         <div className="fc-col-sm">
           <div className="footer-text">
             <div className="footer-text-content">
-              <p className="sm caps">&copy; 2025 All Rights Reserved</p>
+              <p className="sm caps">&copy; 2025 Todos los Derechos Reservados</p>
             </div>
           </div>
         </div>

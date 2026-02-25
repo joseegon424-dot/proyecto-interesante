@@ -11,31 +11,31 @@ const ProcessCards = () => {
   const processCardsData = [
     {
       index: "01",
-      title: "Principles",
+      title: "Principios",
       image: "/images/process/process_001.jpeg",
       description:
-        "We design with restraint and intention. Every decision is shaped by a set of values—clarity, structure, and calm execution.",
+        "Diseñamos con contención e intención. Cada decisión está moldeada por un conjunto de valores: claridad, estructura y ejecución serena.",
     },
     {
       index: "02",
-      title: "Approach",
+      title: "Enfoque",
       image: "/images/process/process_002.jpeg",
       description:
-        "Our process is iterative and deliberate. We prioritize simplicity over excess, and build systems that scale with clarity.",
+        "Nuestro proceso es iterativo y deliberado. Priorizamos la simplicidad sobre el exceso y construimos sistemas que escalan con claridad.",
     },
     {
       index: "03",
-      title: "Practice",
+      title: "Práctica",
       image: "/images/process/process_003.jpeg",
       description:
-        "We work at the intersection of design and code. Every detail is shaped by consistency, rhythm, and quiet precision.",
+        "Trabajamos en la intersección del diseño y el código. Cada detalle está moldeado por la consistencia, el ritmo y la precisión serena.",
     },
     {
       index: "04",
-      title: "Vision",
+      title: "Visión",
       image: "/images/process/process_004.jpeg",
       description:
-        "We believe the web should feel honest and effortless. Our aim is to create digital experiences that stand the test of time.",
+        "Creemos que la web debe sentirse honesta y sin esfuerzo. Nuestro objetivo es crear experiencias digitales que resistan el paso del tiempo.",
     },
   ];
 
@@ -94,7 +94,7 @@ const ProcessCards = () => {
 
               <div className="process-card-copy">
                 <div className="process-card-copy-title">
-                  <p className="caps">(About the state)</p>
+                  <p className="caps">(Sobre el estado)</p>
                 </div>
                 <div className="process-card-copy-description">
                   <p>{cardData.description}</p>

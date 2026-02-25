@@ -111,9 +111,9 @@ const page = () => {
           <div className="sp-col sp-col-lg">
             <div className="sp-tags">
               <Copy>
-                <p className="sm caps mono">Creative Direction</p>
-                <p className="sm caps mono">Motion Design</p>
-                <p className="sm caps mono">Visual Identity</p>
+                <p className="sm caps mono">Dirección Creativa</p>
+                <p className="sm caps mono">Diseño de Movimiento</p>
+                <p className="sm caps mono">Identidad Visual</p>
               </Copy>
             </div>
           </div>
@@ -126,7 +126,7 @@ const page = () => {
 
             <div className="client">
               <Copy delay={0.3}>
-                <p className="sm caps mono">Self-Initiated</p>
+                <p className="sm caps mono">Iniciativa Propia</p>
               </Copy>
             </div>
           </div>
@@ -136,7 +136,7 @@ const page = () => {
           <div className="sp-col-lg">
             <div className="sp-copy-title">
               <Copy>
-                <h3>Exploring Motion Through Structured Design</h3>
+                <h3>Explorando el Movimiento a través del Diseño Estructurado</h3>
               </Copy>
             </div>
           </div>
@@ -144,26 +144,17 @@ const page = () => {
             <div className="sp-copy-description">
               <Copy>
                 <p>
-                  Timefold 22 is an exploration of motion through layered
-                  temporal loops. Built with a modular design system, the
-                  visuals pulse and stretch to reflect the elasticity of time in
-                  digital environments. The concept embraces minimal forms with
-                  high contrast dynamics to suggest an ongoing shift — folding
-                  the present into an abstract continuum.
+                  Timefold 22 es una exploración del movimiento a través de bucles temporales en capas. Construido con un sistema de diseño modular, los visuales pulsan y se estiran para reflejar la elasticidad del tiempo en entornos digitales. El concepto adopta formas mínimas con dinámicas de alto contraste para sugerir un cambio continuo, integrando el presente en un continuo abstracto.
                 </p>
                 <br />
                 <p>
-                  Designed as a speculative identity for a non-linear brand
-                  system, this piece operates both as a visual experiment and a
-                  creative prompt. Every frame is composed to highlight rhythm,
-                  silence, and distortion — aimed at evoking a subtle tension
-                  between chaos and control.
+                  Diseñado como una identidad especulativa para un sistema de marca no lineal, esta pieza funciona tanto como un experimento visual como un estímulo creativo. Cada fotograma está compuesto para resaltar el ritmo, el silencio y la distorsión, con el objetivo de evocar una tensión sutil entre el caos y el control.
                 </p>
               </Copy>
 
               <div className="sp-link">
                 <div className="sp-link-wrapper">
-                  <BtnLink route="/" label="Live Demo" />
+                  <BtnLink route="/" label="Demo en Vivo" />
                 </div>
               </div>
             </div>
@@ -225,7 +216,7 @@ const page = () => {
       <section className="sp-next-project">
         <div className="sp-next-project-copy">
           <Copy>
-            <p className="sm">(More Projects)</p>
+            <p className="sm">(Más Proyectos)</p>
           </Copy>
           <div className="sp-next-project-names">
             <Copy>

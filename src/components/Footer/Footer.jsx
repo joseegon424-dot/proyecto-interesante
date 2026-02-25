@@ -49,21 +49,21 @@ const Footer = () => {
           <div className="fs-header">
             <div className="footer-text">
               <div className="footer-text-content">
-                <p className="sm caps">( Socials )</p>
+                <p className="sm caps">( Redes Sociales )</p>
               </div>
             </div>
           </div>
           <div className="footer-social">
-            <a href="mailto:contact@codegrid.com">
+            <a href="mailto:contact@xxx.com">
               <div className="footer-text">
                 <div className="footer-text-content">
-                  <h2>Email</h2>
+                  <h2>Correo</h2>
                 </div>
               </div>
             </a>
           </div>
           <div className="footer-social">
-            <a href="https://www.youtube.com/@codegrid">
+            <a href="https://www.youtube.com/@xxx">
               <div className="footer-text">
                 <div className="footer-text-content">
                   <h2>LinkedIn</h2>
@@ -72,7 +72,7 @@ const Footer = () => {
             </a>
           </div>
           <div className="footer-social">
-            <a href="https://www.youtube.com/@codegrid">
+            <a href="https://www.youtube.com/@xxx">
               <div className="footer-text">
                 <div className="footer-text-content">
                   <h2>Behance</h2>
@@ -81,7 +81,7 @@ const Footer = () => {
             </a>
           </div>
           <div className="footer-social">
-            <a href="https://www.youtube.com/@codegrid">
+            <a href="https://www.youtube.com/@xxx">
               <div className="footer-text">
                 <div className="footer-text-content">
                   <h2>Instagram</h2>
@@ -90,7 +90,7 @@ const Footer = () => {
             </a>
           </div>
           <div className="footer-social">
-            <a href="https://vimeo.com/codegrid">
+            <a href="https://vimeo.com/xxx">
               <div className="footer-text">
                 <div className="footer-text-content">
                   <h2>Vimeo</h2>
@@ -105,14 +105,14 @@ const Footer = () => {
         <div className="fc-col-lg">
           <div className="footer-text">
             <div className="footer-text-content">
-              <p className="sm caps">Developed by Codegrid</p>
+              <p className="sm caps">Desarrollado por xxx</p>
             </div>
           </div>
         </div>
         <div className="fc-col-sm">
           <div className="footer-text">
             <div className="footer-text-content">
-              <p className="sm caps">&copy; 2025 All Rights Reserved</p>
+              <p className="sm caps">&copy; 2025 Todos los Derechos Reservados</p>
             </div>
           </div>
         </div>

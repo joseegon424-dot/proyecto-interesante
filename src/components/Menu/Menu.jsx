@@ -342,7 +342,7 @@ const Menu = ({ onMenuStateChange }) => {
             <div className="nav-menu-toggle-open">
               <div className="revealer" onClick={openMenu}>
                 <p className="sm caps mono" ref={menuBtnRef}>
-                  Menu
+                  Menú
                 </p>
               </div>
             </div>
@@ -355,7 +355,7 @@ const Menu = ({ onMenuStateChange }) => {
             <div className="menu-overlay-nav-toggle-close">
               <div className="revealer" onClick={closeMenu}>
                 <p className="sm caps mono" ref={closeBtnRef}>
-                  Close
+                  Cerrar
                 </p>
               </div>
             </div>
@@ -369,7 +369,7 @@ const Menu = ({ onMenuStateChange }) => {
                   navigateTo("/");
                 }}
               >
-                <h1>index,</h1>
+                <h1>inicio,</h1>
               </a>
             </div>
             <div className="revealer">
@@ -380,7 +380,7 @@ const Menu = ({ onMenuStateChange }) => {
                   navigateTo("/work");
                 }}
               >
-                <h1>work,</h1>
+                <h1>proyectos,</h1>
               </a>
             </div>
             <div className="revealer">
@@ -391,7 +391,7 @@ const Menu = ({ onMenuStateChange }) => {
                   navigateTo("/studio");
                 }}
               >
-                <h1>studio,</h1>
+                <h1>estudio,</h1>
               </a>
             </div>
             <div className="revealer">
@@ -402,7 +402,7 @@ const Menu = ({ onMenuStateChange }) => {
                   navigateTo("/archive");
                 }}
               >
-                <h1>archive,</h1>
+                <h1>archivo,</h1>
               </a>
             </div>
             <div className="revealer">
@@ -413,14 +413,14 @@ const Menu = ({ onMenuStateChange }) => {
                   navigateTo("/contact");
                 }}
               >
-                <h1>contact</h1>
+                <h1>contacto</h1>
               </a>
             </div>
           </div>
           <div className="menu-footer" ref={menuFooterColsRef}>
             <div className="menu-footer-col">
               <div className="revealer">
-                <p className="sm caps mono">&copy; 2025 All Rights Reserved</p>
+                <p className="sm caps mono">&copy; 2025 Todos los Derechos Reservados</p>
               </div>
             </div>
             <div className="menu-footer-col">
@@ -428,7 +428,7 @@ const Menu = ({ onMenuStateChange }) => {
                 <div className="revealer">
                   <a
                     className="sm caps mono"
-                    href="https://www.youtube.com/@codegrid"
+                    href="https://www.youtube.com/@xxx"
                   >
                     YouTube
                   </a>
@@ -436,13 +436,13 @@ const Menu = ({ onMenuStateChange }) => {
                 <div className="revealer">
                   <a
                     className="sm caps mono"
-                    href="https://www.instagram.com/codegridweb/"
+                    href="https://www.instagram.com/xxxweb/"
                   >
                     Instagram
                   </a>
                 </div>
                 <div className="revealer">
-                  <a className="sm caps mono" href="https://x.com/codegridweb">
+                  <a className="sm caps mono" href="https://x.com/xxxweb">
                     X
                   </a>
                 </div>
